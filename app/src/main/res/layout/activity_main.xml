@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Pokemon Randomizer 3000 Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="Pokemon Randomizer 3000"
+        android:textColor="@color/colorPrimary"
+        android:textSize="21sp"
+        style="@style/Base.Theme.PokemonAPI"
+        app:layout_constraintBottom_toTopOf="@id/pokemon_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.492"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.057" />
+
+    <!-- Pokemon Name -->
+
+    <!-- Pokemon Type(s) -->
+
+    <!-- Pokemon Image -->
+
+    <TextView
+        android:id="@+id/pokemon_name"
+        android:layout_width="200dp"
+        android:layout_height="25dp"
+        android:layout_marginTop="252dp"
+        android:fontFamily="@font/acme"
+        android:text="Pokemon List"
+        android:textAlignment="textStart"
+        android:textColor="@color/colorSecondary"
+        android:textSize="21sp"
+        style="@style/Base.Theme.PokemonAPI"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.251"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ImageView" />
+
+    <ImageView
+        android:id="@+id/ImageView"
+        android:layout_width="150dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="128dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.015"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.499" />
+
+    <!-- Randomize Pokemon Button -->
+
+    <!-- Radio Group for Normal/Shiny -->
+    <Button
+        android:id="@+id/petButton"
+        android:layout_width="190dp"
+        android:layout_height="50dp"
+        android:text="Randomize Pokemon!"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.19"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintStart_toEndOf="@id/petButton"
+        app:layout_constraintTop_toTopOf="@id/petButton"
+        app:layout_constraintBottom_toBottomOf="@id/petButton"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="-10dp">
+
+            <RadioButton
+                android:id="@+id/radioNormal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:layout_width="90dp"
+                android:layout_height="25dp"
+                android:text="Normal"
+                android:textAlignment="textStart"
+                android:textSize="15sp"
+                style="@style/Base.Theme.PokemonAPI"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="-20dp">
+
+            <RadioButton
+                android:id="@+id/radioShiny"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:layout_width="90dp"
+                android:layout_height="25dp"
+                android:fontFamily="@font/arimo"
+                android:text="Shiny"
+                android:textAlignment="textStart"
+                style="@style/Base.Theme.PokemonAPI"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+    </RadioGroup>
+
+    <!-- RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+
+        android:id="@+id/recyclerView"
+        android:layout_width="0dp"
+        android:layout_height="550dp"
+        android:layout_marginEnd="40dp"
+        android:background="@drawable/recyclerview_borders"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.613"
+        app:layout_constraintWidth_percent="0.8" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
